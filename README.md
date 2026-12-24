@@ -266,12 +266,13 @@ The yearly `README` provides space to think about the beginning and the end of t
 
 - 🌱 TO-BE
 - ✅ Showing up / making progress
-- 💻 Technical work
+- 🛠️ Building / Creating / Development
 - 📚 Learning
 - ⭐ Major events or milestones
 - 🔥 Busy periods
 - 🚀 Focused work periods
 - ✨ Memorable moments
+- ☕ Rest / Taking a break / Recharging
 
 The daily, weekly, and monthly logs provide different ways to reflect on your work and growth.
 
